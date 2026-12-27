@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="TEKUA TELECOM provides security camera installation, smart home security, Wi-Fi, structured cabling and network infrastructure for homes and businesses in California.">
+  <title>TEKUA TELECOM | Security & Network Infrastructure</title>
+  <style>
+    :root {
+      --navy:#071426; --navy2:#0d2038; --blue:#1769e0; --cyan:#36c5e8;
+      --ink:#142238; --muted:#637187; --line:#e3eaf2; --paper:#f5f8fc;
+      --white:#fff; --radius:20px; --shadow:0 18px 50px rgba(8,28,55,.11);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    button,input,textarea,select{font:inherit}
+    .container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:#04101f;color:#d9e6f7;font-size:.86rem}
+    .topbar .container{display:flex;justify-content:space-between;gap:16px;padding:9px 0}
+    .topbar a{color:#fff}
+    header{position:sticky;top:0;z-index:50;background:rgba(7,20,38,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px;color:#fff}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.08em;font-size:1.05rem}
+    .brand-mark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));font-weight:900;color:white;box-shadow:0 7px 22px #1769e055}
+    .brand small{display:block;font-size:.58rem;letter-spacing:.22em;color:#9db5d2;font-weight:650;margin-top:-3px}
+    .nav-links{display:flex;align-items:center;gap:25px;font-size:.92rem;color:#d5e0ee}
+    .nav-links a:hover{color:#69d8f4}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:13px 20px;background:linear-gradient(135deg,var(--blue),#258ce9);color:#fff;font-weight:750;cursor:pointer;box-shadow:0 10px 24px #1769e033;transition:.2s}
+    .nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .menu-btn{display:none;background:transparent;color:#fff;border:1px solid #52647b;border-radius:10px;padding:8px 12px}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 80% 20%,#144e83 0,transparent 32%),linear-gradient(120deg,#061326,#0b2543 65%,#09203a);color:#fff}
+    .hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #4abbe633;border-radius:50%;right:-160px;bottom:-300px;box-shadow:0 0 0 55px #4abbe60b,0 0 0 110px #4abbe608}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;padding:92px 0 100px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#8ee8ff;text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800}
+    .eyebrow:before{content:"";width:24px;height:2px;background:var(--cyan)}
+    h1{font-size:clamp(2.6rem,5.2vw,4.65rem);line-height:1.05;letter-spacing:-.045em;margin:19px 0 22px;max-width:760px}
+    h1 span{color:#60d6f3}
+    .hero-copy{font-size:1.12rem;color:#c5d5e8;max-width:620px;margin-bottom:30px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px}
+    .btn-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #8ba5c2;color:white;padding:12px 20px;border-radius:999px;font-weight:700}
+    .hero-note{margin-top:24px;color:#a8bdd4;font-size:.87rem}
+    .visual{min-height:410px;position:relative;display:grid;place-items:center}
+    .orbit{width:min(390px,90%);aspect-ratio:1;border:1px solid #62d8f344;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#1b5a8b66,transparent 65%)}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #62d8f322;border-radius:50%}
+    .orbit:before{inset:35px}.orbit:after{inset:75px}
+    .shield{width:155px;height:180px;clip-path:polygon(50% 0,94% 16%,88% 67%,50% 100%,12% 67%,6% 16%);background:linear-gradient(145deg,#2b9df0,#0c4d9c);display:grid;place-items:center;filter:drop-shadow(0 20px 35px #0008)}
+    .shield svg{width:76px;height:76px}
+    .float-card{position:absolute;background:#102a47;border:1px solid #6ba5cf55;border-radius:15px;padding:13px 16px;box-shadow:var(--shadow);color:#eaf6ff;font-size:.85rem}
+    .float-card strong{display:block;font-size:1rem}
+    .fc-one{top:40px;right:0}.fc-two{bottom:44px;left:0}
+    section{padding:84px 0}
+    .section-head{max-width:720px;margin-bottom:38px}
+    .kicker{color:var(--blue);font-size:.76rem;text-transform:uppercase;letter-spacing:.16em;font-weight:850}
+    h2{font-size:clamp(2rem,3.5vw,3rem);line-height:1.12;letter-spacing:-.035em;margin:10px 0 14px;color:#10213a}
+    .section-head p{color:var(--muted);font-size:1.05rem;margin:0}
+    .services{background:var(--paper)}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.22s}
+    .service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b8d2f2}
+    .service-icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#eaf3ff;color:var(--blue);margin-bottom:18px}
+    .service-icon svg{width:25px;height:25px}
+    .service-card h3{margin:0 0 8px;font-size:1.15rem}
+    .service-card p{margin:0;color:var(--muted);font-size:.94rem}
+    .service-card a{display:inline-block;margin-top:16px;color:var(--blue);font-weight:800;font-size:.9rem}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .feature-panel{background:linear-gradient(145deg,#081a31,#103b64);color:white;border-radius:26px;padding:34px;position:relative;overflow:hidden;min-height:350px}
+    .feature-panel:after{content:"";position:absolute;width:270px;height:270px;border:1px solid #70d7f544;border-radius:50%;right:-85px;bottom:-120px;box-shadow:0 0 0 35px #70d7f511,0 0 0 70px #70d7f508}
+    .feature-panel h3{font-size:1.7rem;line-height:1.2;max-width:370px;margin:0 0 12px;position:relative;z-index:1}
+    .feature-panel p{color:#c4d8eb;max-width:390px;position:relative;z-index:1}
+    .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:28px;position:relative;z-index:1}
+    .feature-list span{font-size:.88rem;color:#e3f4ff}
+    .feature-list span:before{content:"✓";color:#63d8f3;font-weight:900;margin-right:8px}
+    .check-list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:13px}
+    .check-list li{display:flex;gap:12px;color:#43536a}
+    .check-list li:before{content:"✓";flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:#e5f5ff;color:#0872c9;display:grid;place-items:center;font-weight:900}
+    .process{background:var(--paper)}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .step{padding:24px;background:white;border:1px solid var(--line);border-radius:18px}
+    .step-no{font-size:2rem;font-weight:900;color:#b6d5f8;line-height:1}
+    .step h3{font-size:1.05rem;margin:14px 0 7px}
+    .step p{margin:0;color:var(--muted);font-size:.91rem}
+    .cta-band{background:linear-gradient(110deg,#0b2b4d,#1265b5);color:white;padding:54px 0}
+    .cta-content{display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .cta-content h2{color:white;margin:0 0 8px;font-size:clamp(1.8rem,3vw,2.5rem)}
+    .cta-content p{color:#d0e5fa;margin:0}
+    .cta-band .btn{background:white;color:#0c4b8c;box-shadow:none;white-space:nowrap}
+    .contact{background:#fff}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px}
+    .contact-info{background:var(--navy);color:white;padding:32px;border-radius:22px}
+    .contact-info h3{font-size:1.5rem;margin:0 0 10px}
+    .contact-info p{color:#b9cbe0}
+    .contact-item{display:flex;gap:13px;margin-top:22px;color:#e6f2ff}
+    .contact-item b{display:block;color:#91a9c5;font-size:.75rem;text-transform:uppercase;letter-spacing:.1em}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field{display:grid;gap:7px}
+    .field.full{grid-column:1/-1}
+    label{font-size:.88rem;font-weight:750;color:#263850}
+    input,textarea,select{width:100%;padding:13px 14px;border:1px solid #d5dfeb;border-radius:11px;background:#fbfdff;color:#142238;outline:none}
+    input:focus,textarea:focus,select:focus{border-color:#3989e8;box-shadow:0 0 0 3px #3989e81c}
+    textarea{min-height:125px;resize:vertical}
+    .form-note{font-size:.82rem;color:var(--muted);grid-column:1/-1;margin:0}
+    .form-status{grid-column:1/-1;color:#12643d;font-weight:700;min-height:24px}
+    footer{background:#04101f;color:#a9bbd0;padding:35px 0}
+    .footer-main{display:flex;justify-content:space-between;gap:30px;align-items:center}
+    footer .brand{color:#fff}
+    .footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:.88rem}
+    footer a:hover{color:white}
+    .copyright{border-top:1px solid #203249;margin-top:25px;padding-top:18px;font-size:.8rem;color:#8095ae}
+    .notice{font-size:.8rem;color:#8fa3ba;margin-top:10px}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:15px;padding:70px 0}.visual{min-height:340px}.service-grid{grid-template-columns:repeat(2,1fr)}.split{gap:30px}.steps{grid-template-columns:repeat(2,1fr)}.contact-grid{gap:25px}}
+    @media(max-width:680px){
+      .container{width:min(100% - 30px,1160px)}.topbar .container{justify-content:center;text-align:center}.topbar .top-extra{display:none}
+      .nav{height:68px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#071426;padding:20px 24px 26px;flex-direction:column;align-items:stretch;border-top:1px solid #263c56}
+      .nav-links.open{display:flex}.nav-links a{padding:8px 0}.nav-cta{display:none}
+      .hero-grid{padding:58px 0 60px}.hero-copy{font-size:1rem}.visual{min-height:290px}.orbit{width:270px}.shield{width:120px;height:145px}.fc-one{right:-3px;top:18px}.fc-two{left:-3px;bottom:16px}.float-card{font-size:.75rem}
+      section{padding:64px 0}.service-grid,.split,.contact-grid{grid-template-columns:1fr}.service-grid{gap:13px}.service-card{padding:22px}.steps{grid-template-columns:1fr 1fr}.feature-panel{min-height:320px;padding:26px}.cta-content{align-items:flex-start;flex-direction:column}.cta-band{padding:42px 0}form{grid-template-columns:1fr}.field.full,.form-note,.form-status{grid-column:auto}.footer-main{align-items:flex-start;flex-direction:column}
+    }
+    @media(max-width:390px){.steps{grid-template-columns:1fr}.hero-actions .btn,.hero-actions .btn-outline{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>California-based security & network technology</span>
+      <span class="top-extra">Residential • Commercial • Network Infrastructure</span>
+    </div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="TEKUA TELECOM home">
+        <span class="brand-mark">T</span>
+        <span>TEKUA TELECOM<small>CONNECTING • SECURING • EMPOWERING</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu ☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#about">About</a><a href="#process">Our process</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Request a quote <span>→</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Security technology & connectivity</div>
+          <h1>Connecting people.<br><span>Securing what matters.</span></h1>
+          <p class="hero-copy">Practical security and networking solutions for homes and businesses. From camera systems and video doorbells to Wi-Fi, structured cabling and network infrastructure, TEKUA TELECOM helps keep you connected and protected.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Get a free estimate <span>→</span></a>
+            <a class="btn-outline" href="#services">Explore our services</a>
+          </div>
+          <div class="hero-note">Residential and commercial projects • California</div>
+        </div>
+        <div class="visual" aria-label="Illustration representing secure connectivity">
+          <div class="orbit">
+            <div class="shield">
+              <svg viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M40 8 64 18v18c0 17-10 28-24 36C26 64 16 53 16 36V18L40 8Z" stroke="white" stroke-width="4"/><path d="M27 39h26M40 26v26" stroke="white" stroke-width="4" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+          <div class="float-card fc-one"><strong>Smart security</strong>Camera & access solutions</div>
+          <div class="float-card fc-two"><strong>Reliable networks</strong>Wi-Fi • Ethernet • Fiber</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">What we do</div>
+          <h2>Technology that works for your space.</h2>
+          <p>One team for the essential systems that help protect your property and keep your devices, people and operations connected.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10 12 4l9 6v10H3z"/><path d="M8 20v-6h8v6M7 10h.01M17 10h.01"/></svg></div>
+            <h3>Security camera systems</h3><p>IP cameras, CCTV, video recording and remote-viewing setup for residential and commercial properties.</p><a href="#contact" data-service="Security camera systems">Request camera installation →</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11a8 8 0 0 1 16 0v8H4z"/><path d="M8 11h8M9 19v2m6-2v2M12 7v4"/></svg></div>
+            <h3>Video doorbells & smart home</h3><p>Video doorbells, smart locks and connected entry devices, subject to device and property compatibility.</p><a href="#contact" data-service="Video doorbells and smart home">Discuss smart home options →</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8a10 10 0 0 1 14 0M8 11a6 6 0 0 1 8 0m-5 4a2 2 0 0 1 2 0"/><circle cx="12" cy="18" r="1"/></svg></div>
+            <h3>Wi-Fi & network setup</h3><p>Router configuration, mesh Wi-Fi, wireless access points and coverage improvements for homes and offices.</p><a href="#contact" data-service="Wi-Fi and network setup">Improve your network →</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h4m-4 4h10"/></svg></div>
+            <h3>Structured cabling</h3><p>Cat5e/Cat6 cabling, data drops, patch panels and organized network connections.</p><a href="#contact" data-service="Structured cabling">Plan a cabling project →</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h3"/></svg></div>
+            <h3>Business network infrastructure</h3><p>Switches, routers, racks, network configuration and infrastructure support for growing businesses.</p><a href="#contact" data-service="Business network infrastructure">Discuss business networking →</a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="5"/></svg></div>
+            <h3>Maintenance & troubleshooting</h3><p>System checks, connectivity troubleshooting, configuration assistance and ongoing support plans.</p><a href="#contact" data-service="Maintenance and troubleshooting">Request technical support →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container split">
+        <div>
+          <div class="kicker">Why TEKUA TELECOM</div>
+          <h2>Designed around your needs. Installed with care.</h2>
+          <p style="color:var(--muted)">Every property and network is different. We start by understanding your goals, reviewing the site and recommending a solution that fits your requirements and budget.</p>
+          <ul class="check-list">
+            <li>Solutions for both residential and commercial environments</li>
+            <li>Clear project scopes and straightforward estimates</li>
+            <li>Thoughtful equipment selection and clean installations</li>
+            <li>Configuration guidance and support after installation</li>
+          </ul>
+        </div>
+        <div class="feature-panel">
+          <div class="eyebrow">Our commitment</div>
+          <h3>Connecting today. Building tomorrow.</h3>
+          <p>We believe technology should make spaces more secure, businesses more capable and everyday connectivity more dependable.</p>
+          <div class="feature-list"><span>Security systems</span><span>Smart technology</span><span>Network solutions</span><span>Technical support</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">How it works</div>
+          <h2>A clear process from first call to final setup.</h2>
+          <p>We keep projects organized, communicate the scope and confirm the solution before work begins.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><div class="step-no">01</div><h3>Tell us what you need</h3><p>Share your property type, goals, preferred timeline and any existing equipment.</p></article>
+          <article class="step"><div class="step-no">02</div><h3>Review & estimate</h3><p>We discuss the site requirements, equipment options, project scope and pricing.</p></article>
+          <article class="step"><div class="step-no">03</div><h3>Install & configure</h3><p>Once approved and scheduled, the team completes the agreed installation and setup.</p></article>
+          <article class="step"><div class="step-no">04</div><h3>Test & hand over</h3><p>We review the completed work, explain system operation and discuss support options.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <div class="container cta-content">
+        <div><h2>Ready to improve your security or connectivity?</h2><p>Tell us about your project. Let's find the right solution.</p></div>
+        <a class="btn" href="#contact">Request a consultation →</a>
+      </div>
+    </div>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Contact us</div>
+          <h2>Let's talk about your project.</h2>
+          <p>Complete the form and your email app will open with your project details ready to send.</p>
+        </div>
+        <div class="contact-grid">
+          <aside class="contact-info">
+            <h3>TEKUA TELECOM</h3>
+            <p>Security systems, smart technology and network infrastructure for homes and businesses.</p>
+            <div class="contact-item"><span>⌖</span><div><b>Service area</b>California, United States</div></div>
+            <div class="contact-item"><span>✉</span><div><b>Email</b><a id="emailLink" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></div></div>
+            <div class="contact-item"><span>☎</span><div><b>Phone</b><a id="phoneLink" href="tel:+10000000000">Add your business phone</a></div></div>
+            <p class="notice">Replace the sample email and phone number in the website settings before publishing.</p>
+          </aside>
+          <form id="quoteForm">
+            <div class="field"><label for="name">Your name *</label><input id="name" name="name" autocomplete="name" required placeholder="Full name"></div>
+            <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+            <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555"></div>
+            <div class="field"><label for="customerType">I'm a...</label><select id="customerType" name="customerType"><option>Homeowner</option><option>Business owner</option><option>Property manager</option><option>Contractor / partner</option><option>Other</option></select></div>
+            <div class="field full"><label for="service">Service needed *</label><select id="service" name="service" required><option value="">Choose a service</option><option>Security camera systems</option><option>Video doorbells and smart home</option><option>Wi-Fi and network setup</option><option>Structured cabling</option><option>Business network infrastructure</option><option>Maintenance and troubleshooting</option><option>Multiple services / not sure</option></select></div>
+            <div class="field full"><label for="details">Tell us about your project *</label><textarea id="details" name="details" required placeholder="What would you like installed or improved? Include your city and approximate project size if known."></textarea></div>
+            <p class="form-note">By sending this request, you agree that TEKUA TELECOM may contact you about this inquiry. Do not include passwords or sensitive security information.</p>
+            <button class="btn field full" type="submit">Prepare my request →</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand" href="#home"><span class="brand-mark">T</span><span>TEKUA TELECOM<small>CONNECTING • SECURING • EMPOWERING</small></span></a>
+        <div class="footer-links"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#" id="linkedinLink">LinkedIn</a></div>
+      </div>
+      <div class="copyright">© <span id="year"></span> TEKUA TELECOM. All rights reserved. <span style="float:right">Connecting Today, Building Tomorrow.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    /*
+      WEBSITE SETTINGS
+      Before publishing, replace the sample values below with your real business contact details.
+      This static site does not store form submissions. The form opens the visitor's email app.
+    */
+    const SITE_CONFIG = {
+      contactEmail: "YOUR_EMAIL@example.com",
+      phoneDisplay: "Add your business phone",
+      phoneDial: "+10000000000",
+      linkedinUrl: "https://www.linkedin.com/company/tekua-telecom/"
+    };
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("emailLink").textContent = SITE_CONFIG.contactEmail;
+    document.getElementById("emailLink").href = "mailto:" + SITE_CONFIG.contactEmail;
+    document.getElementById("phoneLink").textContent = SITE_CONFIG.phoneDisplay;
+    document.getElementById("phoneLink").href = "tel:" + SITE_CONFIG.phoneDial;
+    document.getElementById("linkedinLink").href = SITE_CONFIG.linkedinUrl;
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.textContent = isOpen ? "Close ✕" : "Menu ☰";
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "Menu ☰";
+    }));
+
+    document.querySelectorAll("[data-service]").forEach(link => {
+      link.addEventListener("click", () => {
+        document.getElementById("service").value = link.dataset.service;
+      });
+    });
+
+    document.getElementById("quoteForm").addEventListener("submit", event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      if (!form.reportValidity()) return;
+
+      if (SITE_CONFIG.contactEmail === "YOUR_EMAIL@example.com") {
+        document.getElementById("formStatus").textContent =
+          "Website setup needed: replace YOUR_EMAIL@example.com in SITE_CONFIG with your business email before accepting inquiries.";
+        return;
+      }
+
+      const data = new FormData(form);
+      const subject = encodeURIComponent("Website project inquiry — " + data.get("service"));
+      const body = encodeURIComponent(
+        "New inquiry for TEKUA TELECOM\n\n" +
+        "Name: " + data.get("name") + "\n" +
+        "Email: " + data.get("email") + "\n" +
+        "Phone: " + (data.get("phone") || "Not provided") + "\n" +
+        "Customer type: " + data.get("customerType") + "\n" +
+        "Service: " + data.get("service") + "\n\n" +
+        "Project details:\n" + data.get("details")
+      );
+      document.getElementById("formStatus").textContent = "Opening your email app with the inquiry. Please review and send the message.";
+      window.location.href = "mailto:" + SITE_CONFIG.contactEmail + "?subject=" + subject + "&body=" + body;
+    });
+  </script>
+</body>
+</html>
